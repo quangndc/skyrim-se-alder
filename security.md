@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Skyrim Special Edition · Updated 2026-12-18 · Shared under the MIT License*
+*Skyrim Special Edition · Updated 2026-12-19 · Shared under the MIT License*
